@@ -1,0 +1,12 @@
+{
+  "name": "document-parser-scripts",
+  "version": "1.0.0",
+  "description": "Dependencies for document-parser skill scripts",
+  "main": "parse_doc.cjs",
+  "dependencies": {
+    "mammoth": "^1.6.0",
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5",
+    "csv-parse": "^5.5.0"
+  }
+}
